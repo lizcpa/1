@@ -1,0 +1,22 @@
+# 公共配置
+spring.application.name=bookw
+spring.profiles.active=dev
+server.port=8080
+
+# JPA 公共配置
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.open-in-view=false
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQLDialect
+
+# JWT 配置
+jwt.secret=bookw-blog-secret-key-must-be-at-least-256-bits-long-for-hs256-algorithm
+jwt.expiration=86400000
+
+# Knife4j 配置
+springdoc.swagger-ui.path=/swagger-ui.html
+springdoc.api-docs.path=/v3/api-docs
+knife4j.enable=true
+
+# Actuator
+management.endpoints.web.exposure.include=health,info
+management.endpoint.health.show-details=when-authorized
